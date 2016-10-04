@@ -2,5 +2,15 @@
 Erstellung eines Zeitplans für die Projektplanung
 
 ### 27.09.2016 Dauer: 5 min
-Die Entscheidung getroffen das Projekt mit HTML5, CSS, der Datenbank MySQL und JavaScript technisch umzusetzen
+Die Entscheidung getroffen das Projekt mit HTML5, CSS, der Datenbank MySQL und PHP technisch umzusetzen
+
+### 4.10.2016 Dauer: 30 min
+Aufteilung von PHP (Lukas) und MySQL (Benedikt)
+Festlegung des nächsten Schritt: Aufsetzung des XAMPP Servers.
+                                 Einarbeitung in die Technologien (PHP, MySQL)
+
+
+
+
+
 
