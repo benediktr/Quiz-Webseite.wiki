@@ -13,6 +13,7 @@
 * Festlegung des nächsten Schritt:  
 * -> Aufsetzung des XAMPP Servers
 * -> Einarbeitung in die Technologien (PHP, MySQL)
+* Diverse PHP und HTML Beispiele hinzugefügt, um sich näher mit Sessions beschäftigen zu können (Sourcecode aus [Sessions](http://www.php-einfach.de/php-tutorial/php-sessions/))
  
 ***
                                 
