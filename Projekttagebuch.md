@@ -11,7 +11,7 @@
 ### 4.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt, Lukas
 * Aufteilung von PHP (Lukas) und MySQL (Benedikt)
 * Festlegung des nächsten Schritt:  
-* -> Aufsetzung des XAMPP Servers. 
+* -> Aufsetzung des XAMPP Servers
 * -> Einarbeitung in die Technologien (PHP, MySQL)
  
 ***
