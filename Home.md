@@ -1,1 +1,1 @@
-Welcome to the Quiz-Webseite wiki!
+Projekttagebuch für die Quiz-Webseite.
