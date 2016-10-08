@@ -16,7 +16,11 @@
 * Diverse PHP und HTML Beispiele hinzugefügt, um sich näher mit Sessions beschäftigen zu können (Sourcecode aus [Sessions](http://www.php-einfach.de/php-tutorial/php-sessions/))
  
 ***
-                                
+### 8.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt 
+* Einarbeitung in MySQL: 
+* Grundlagen, Installation von MySQL und myphpadmin
+
+***                                 
 
 
 
