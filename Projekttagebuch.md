@@ -32,7 +32,7 @@
 * Nutzung der App [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql)
 
 ***
-### 10.10.2016 Dauer: 1 Stunde, erledigt von: Lukas
+### 10.10.2016 Dauer: 15 Minuten, erledigt von: Lukas
 * Erste Tests mit PHP in Verbindung mit dem Server
 * Weitere Schritte: Eigenes komplexes PHP-Skript schreiben, welches eine Session erstellen soll (später mit der Datenbank verbinden, User-Accounts etc.)
 
