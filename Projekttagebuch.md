@@ -28,8 +28,8 @@
 
 *** 
 ### 10.10.2016 Dauer: 1 Stunde, erledigt von: Benedikt
-*Einarbeitung in die GUI von phpMyAdmin und Datentypen von MySQL
-*Nutzung der App [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql)
+* Einarbeitung in die GUI von phpMyAdmin und Datentypen von MySQL
+* Nutzung der App [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql)
 
 
 
