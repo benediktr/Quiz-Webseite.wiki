@@ -21,8 +21,12 @@
 * Grundlagen, Installation von MySQL und myphpadmin
 
 ***                                 
+### 10.10.2016 Dauer: 45 Minuten, erledigt von: Lukas 
+* XAMPP nach diversen Rückschlägen (Server konnte nicht gestartet werden) zum starten gebracht
+* Einarbeitung in PHP begonnen (Nutzung der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)
+* Nächste Schritte: Test weise PHP-Skripte schreiben und diese mit dem Server zu verbinden
 
-
+*** 
 
 
 
