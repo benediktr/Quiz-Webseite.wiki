@@ -18,7 +18,7 @@
 ***
 ### 8.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt 
 * Einarbeitung in MySQL: Installation von MySQL und phpMyadmin
-*Installation von XAMPP auf Linux
+* Installation von XAMPP auf Linux
 
 ***                                 
 ### 10.10.2016 Dauer: 45 Minuten, erledigt von: Lukas 
@@ -28,8 +28,9 @@
 
 *** 
 ### 10.10.2016 Dauer: 1 Stunde, erledigt von: Benedikt
-* Einarbeitung in die GUI von phpMyAdmin und Datentypen von MySQL
+* Übersicht verschaffen über die GUI von phpMyAdmin
 * Nutzung der App [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql)
+* Nächste Schritte: Einarbeitung in die Verwendung der GUI von phpMyAdmin
 
 ***
 ### 10.10.2016 Dauer: 15 Minuten, erledigt von: Lukas
@@ -37,7 +38,9 @@
 * Weitere Schritte: Eigenes komplexes PHP-Skript schreiben, welches eine Session erstellen soll (später mit der Datenbank verbinden, User-Accounts etc.)
 
 ***
-
+### 12.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt
+* Einarbeitung in die Verwendung der GUI phpMyAdmin mit dem Tutorial [PHP-Einfach.de](https://www.php-einfach.de/mysql-tutorial/phpmyadmin-datenbank-verwalten/)
+* Nächste Schritte: Verstellen einer Datenbank
 
 
 
