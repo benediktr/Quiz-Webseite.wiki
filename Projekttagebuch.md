@@ -43,6 +43,14 @@
 * Einarbeitung in die Verwendung der GUI phpMyAdmin mit dem Tutorial [PHP-Einfach.de](https://www.php-einfach.de/mysql-tutorial/phpmyadmin-datenbank-verwalten/)
 * Nächste Schritte: Erstellen einer Datenbank
 
+***
+### 15.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt
+*Erstellung einer testweisen Datenbank customers mit phpMyAdmin und Spalten wie id, name, city, email, ...
+*Erlernen des Befehls SELECT über die [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql) App
+*Nächste Schritte: Datenbank mit Daten füllen, diese aktualisieren, abrufen und löschen
+
+*Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
+
 
 
 
