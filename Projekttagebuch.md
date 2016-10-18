@@ -50,8 +50,13 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 * Erstellung einer testweisen Datenbank customers mit phpMyAdmin und Spalten wie id, name, city, email, ...
 * Erlernen des Befehls SELECT über die [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql) App
 * Nächste Schritte: Erlernen der Befehle um eine Datenbank mit Daten füllen, diese aktualisieren, abrufen, löschen und diese dann testen 
+***
 
+
+***
+###
 * Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
+
 
 
 
