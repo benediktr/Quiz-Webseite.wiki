@@ -50,17 +50,22 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 * Erstellung einer testweisen Datenbank customers mit phpMyAdmin und Spalten wie id, name, city, email, ...
 * Erlernen des Befehls SELECT über die [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql) App
 * Nächste Schritte: Erlernen der Befehle um eine Datenbank mit Daten füllen, diese aktualisieren, abrufen, löschen und diese dann testen 
+
 ***
 ###17.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 *Einlernung in die Verwaltungsbefehle von MySQL wie INSERT INTO, UPDATE, DROP, DELETE, CREATE TABLE
 ***
+
 ###18.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 *Test von den Befehlen an einer testweisen Datenbank (siehe mySQL_test1)
 
 ***
 * Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
 
-
+***
+###19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
+* Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
+* Designen des Datenbankaufbaus (siehe Zeichnung)
 
 
 
