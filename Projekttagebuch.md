@@ -66,6 +66,6 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 ###19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
 * Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
 * Designen des Datenbankaufbaus (siehe Zeichnung)
-
+* Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
 
 
