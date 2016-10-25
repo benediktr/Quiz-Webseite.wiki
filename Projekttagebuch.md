@@ -60,12 +60,16 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 * Test von den Befehlen an einer testweisen Datenbank (siehe mySQL_test1)
 
 ***
-* Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
+Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
 
 ***
 ###19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
 * Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
 * Designen des Datenbankaufbaus (siehe Zeichnung)
 * Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
+
+***
+Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
+***
 
 
