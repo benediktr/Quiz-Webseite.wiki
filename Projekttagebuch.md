@@ -78,7 +78,7 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 
 ***
 ### 26.10.2016 Dauer: 60 Minuten, erledigt von: Lukas
-* App durchgearbeitet, keinen weiteren Lernstoff seitens der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de))
+* App durchgearbeitet, keinen weiteren Lernstoff seitens der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)
 * Grundkenntnisse erfolgreich angeeignet
 * Nächster Schritt: Eigene kleine Test-Webseite erstellen und mit PHP darauf zugreifen (simulierter Login)
 ![](http://image.prntscr.com/image/6ab3770af4d34f479884dd274a1fdaa1.png)
