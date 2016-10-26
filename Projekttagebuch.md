@@ -47,7 +47,7 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 
 ***
 ### 11.10.2016 Dauer: 30 Minuten, erledigt von: Lukas
-* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)) Grundkenntnisse erarbeitet (Variablen, mit Variablen rechnen)
+* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de) Grundkenntnisse erarbeitet (Variablen, mit Variablen rechnen)
 
 ***
 ### 15.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt
@@ -57,7 +57,7 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 
 ***
 ### 16.10.2016 Dauer: 30 Minuten, erledigt von: Lukas
-* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)) weitere Grundkenntnisse erarbeitet, bearbeiten von Dateien (Textdokumenten), beschreiben und auslesen
+* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de) weitere Grundkenntnisse erarbeitet, bearbeiten von Dateien (Textdokumenten), beschreiben und auslesen
 
 ***
 ### 17.10.2016 Dauer 30 Minuten, erledigt von Benedikt
