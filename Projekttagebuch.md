@@ -46,27 +46,41 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 * Nächste Schritte: Erstellen einer Datenbank
 
 ***
+### 11.10.2016 Dauer: 30 Minuten, erledigt von: Lukas
+* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)) Grundkenntnisse erarbeitet (Variablen, mit Variablen rechnen)
+
+***
 ### 15.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt
 * Erstellung einer testweisen Datenbank customers mit phpMyAdmin und Spalten wie id, name, city, email, ...
 * Erlernen des Befehls SELECT über die [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql) App
 * Nächste Schritte: Erlernen der Befehle um eine Datenbank mit Daten füllen, diese aktualisieren, abrufen, löschen und diese dann testen 
 
 ***
-###17.10.2016 Dauer 30 Minuten, erledigt von Benedikt
+### 16.10.2016 Dauer: 30 Minuten, erledigt von: Lukas
+* Mit der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)) weitere Grundkenntnisse erarbeitet, bearbeiten von Dateien (Textdokumenten), beschreiben und auslesen
+
+***
+### 17.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 * Einlernung in die Verwaltungsbefehle von MySQL wie INSERT INTO, UPDATE, DROP, DELETE, CREATE TABLE
 ***
 
-###18.10.2016 Dauer 30 Minuten, erledigt von Benedikt
+### 18.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 * Test von den Befehlen an einer testweisen Datenbank (siehe mySQL_test1)
 
 ***
 Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
 
 ***
-###19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
+### 19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
 * Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
 * Designen des Datenbankaufbaus (siehe Zeichnung)
 * Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
+
+***
+### 26.10.2016 Dauer: 45 Minuten, erledigt von: Lukas
+* App durchgearbeitet, keinen weiteren Lernstoff seitens der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de))
+* Grundkenntnisse erfolgreich angeeignet
+* Nächster Schritt: Eigene kleine Test-Webseite erstellen und mit PHP darauf zugreifen (simulierter Login)
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
