@@ -81,7 +81,9 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 * App durchgearbeitet, keinen weiteren Lernstoff seitens der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de)
 * Grundkenntnisse erfolgreich angeeignet
 * Nächster Schritt: Eigene kleine Test-Webseite erstellen und mit PHP darauf zugreifen (simulierter Login)
-![](http://image.prntscr.com/image/6ab3770af4d34f479884dd274a1fdaa1.png)
+![](http://image.prntscr.com/image/8a29d34f34c64f21826406f97b43811b.png)
+![](http://image.prntscr.com/image/8640194bedb54395be0c3c963574fb20.png)
+![](http://image.prntscr.com/image/37ca67bbd9f242ca9b6aad14d8e42b06.png)
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
