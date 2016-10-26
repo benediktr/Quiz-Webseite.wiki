@@ -77,10 +77,11 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 * Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
 
 ***
-### 26.10.2016 Dauer: 45 Minuten, erledigt von: Lukas
+### 26.10.2016 Dauer: 60 Minuten, erledigt von: Lukas
 * App durchgearbeitet, keinen weiteren Lernstoff seitens der App [Learn PHP](https://play.google.com/store/apps/details?id=com.sololearn.php&hl=de))
 * Grundkenntnisse erfolgreich angeeignet
 * Nächster Schritt: Eigene kleine Test-Webseite erstellen und mit PHP darauf zugreifen (simulierter Login)
+* ![](http://image.prntscr.com/image/6ab3770af4d34f479884dd274a1fdaa1.png)
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
