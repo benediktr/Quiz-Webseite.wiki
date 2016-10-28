@@ -87,6 +87,9 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
-***
 
+***
+### 28.10.2016 Dauer 45 Minuten, erledigt von: Benedikt
+* Datenbankstruktur
+![](http://image.prntscr.com/image/cbc1d01971414af4b9bf7e95cc1d33ff.jpg)
 
