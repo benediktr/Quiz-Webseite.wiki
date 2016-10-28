@@ -62,8 +62,8 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 ***
 ### 17.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 * Einlernung in die Verwaltungsbefehle von MySQL wie INSERT INTO, UPDATE, DROP, DELETE, CREATE TABLE
-***
 
+***
 ### 18.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 * Test von den Befehlen an einer testweisen Datenbank (siehe mySQL_test1)
 
