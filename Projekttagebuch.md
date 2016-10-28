@@ -66,7 +66,7 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 ***
 ### 18.10.2016 Dauer 30 Minuten, erledigt von Benedikt
 * Test von den Befehlen an einer testweisen Datenbank (siehe mySQL_test1)
-
+* AbSchluss der [Learn SQL](https://play.google.com/store/apps/details?id=com.sololearn.sql) App
 ***
 Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl der Datenbanken und  Zugriffsmöglichkeiten enthält
 
