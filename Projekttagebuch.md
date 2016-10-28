@@ -76,6 +76,7 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 * Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
 * Designen des Datenbankaufbaus (siehe Zeichnung)
 * Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
+![](http://prntscr.com/czzlvh)
 
 ***
 ### 26.10.2016 Dauer: 60 Minuten, erledigt von: Lukas
