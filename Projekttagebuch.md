@@ -75,8 +75,9 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 ### 19.10.2016 Dauer: 45 Minuten, erledigt von Lukas, Benedikt
 * Planung des weiteren Vorgehens: Einarbeitung in die Herstellung einer DatenbankVerbindung mittels PHP Data Objects
 * Designen des Datenbankaufbaus (siehe Zeichnung)
+![](http://image.prntscr.com/image/cbc1d01971414af4b9bf7e95cc1d33ff.jpg)
 * Nächster Schritt: Testwebsite um die Verbindung zu einer Datenbank zu testen. (Session starten und beenden)
-![](http://prntscr.com/czzlvh)
+
 
 ***
 ### 26.10.2016 Dauer: 60 Minuten, erledigt von: Lukas
@@ -88,8 +89,5 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
 
-***
-### 28.10.2016 Dauer 45 Minuten, erledigt von: Benedikt
-* Datenbankstruktur
-![](http://image.prntscr.com/image/cbc1d01971414af4b9bf7e95cc1d33ff.jpg)
+
 
