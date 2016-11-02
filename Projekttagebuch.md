@@ -88,6 +88,14 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
+***
 
+### 2.11.2016 Dauer: 3 Stunden 40 Minuten Erledigt von: Lukas, Benedikt
+* Einarbeitung in php MySQL Verbindung
+* Verbindung zu einer Datenbank herstellen per php
+* Erweiterung des Wissens durch fachliche Videos durch Youtube-Videos
+* php Skript zum Herstellen einer Verbindung erstellt
+* Beratung über die notwendigen php Skripte
+* Nächste Schritte: Realisierung der php Skripte, Entwurf der Webseite zum Testen, Überlegung über das weitere Verfahren
 
 
