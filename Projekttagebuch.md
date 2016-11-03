@@ -107,3 +107,5 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Aufgetretene Probleme erfolgreich gelöst
 * Besprechung der Lösung des Speichern eines Spielstandes
 * Nächste Schritte: Passwort zurücksetzen realisieren, Profilübersicht erstellen, "Themengebiet auswählen -> Spielstarten"- realisieren
+* Benedikt: Themengebiete realisieren (in HTML), Datenbank abändern
+* Lukas: Profilübersicht (Passwort zurücksetzen, E-Mail zurücksetzen, Allgemeine Informationen anzeigen)
