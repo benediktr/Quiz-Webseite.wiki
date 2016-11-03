@@ -109,3 +109,4 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Nächste Schritte: Passwort zurücksetzen realisieren, Profilübersicht erstellen, "Themengebiet auswählen -> Spielstarten"- realisieren
 * Benedikt: Themengebiete realisieren (in HTML), Datenbank abändern
 * Lukas: Profilübersicht (Passwort zurücksetzen, E-Mail zurücksetzen, Allgemeine Informationen anzeigen)
+![](http://image.prntscr.com/image/446ed1f9f7aa46008b874cb9b2b46087.jpg)
