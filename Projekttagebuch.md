@@ -115,3 +115,4 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Festlegung der Themen: Bibel, Sport und Freizeit, Essen und Trinken, Geographie und Länder, Film, Zeit und Geschichte, Kunst und Design, Musik, TV, Politik, Wissenschaft,Tiere und Natur, Technik
 * Erstellung einer HTML Datei die über die Themenauswahl anzeigt
 * Änderung der user Datenbank um die Themen und eine Score Spalte
+Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema beinhalten 
