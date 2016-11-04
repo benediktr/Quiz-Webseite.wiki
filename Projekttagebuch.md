@@ -110,3 +110,8 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Benedikt: Themengebiete realisieren (in HTML), Datenbank abändern
 * Lukas: Profil Übersicht (Passwort zurücksetzen, E-Mail zurücksetzen, Allgemeine Informationen anzeigen)
 ![](http://image.prntscr.com/image/446ed1f9f7aa46008b874cb9b2b46087.jpg)
+
+### 4.11.2016 Dauer: 30 Minuten erledigt von: Benedikt
+* Festlegung der Themen: Bibel, Sport und Freizeit, Essen und Trinken, Geographie und Länder, Film, Zeit und Geschichte, Kunst und Design, Musik, TV, Politik, Wissenschaft,Tiere und Natur, Technik
+* Erstellung einer HTML Datei die über die Themenauswahl anzeigt
+* Änderung der user Datenbank um die Themen und eine Score Spalte
