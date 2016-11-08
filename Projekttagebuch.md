@@ -88,8 +88,8 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 
 ***
 Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
-***
 
+***
 ### 2.11.2016 Dauer: 3 Stunden 40 Minuten, erledigt von: Lukas, Benedikt
 * Einarbeitung in php MySQL Verbindung
 * Verbindung zu einer Datenbank herstellen per php
@@ -98,6 +98,7 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Beratung über die notwendigen php Skripte
 * Nächste Schritte: Realisierung der php Skripte, Entwurf der Webseite zum Testen, Überlegung über das weitere Verfahren
 
+***
 ### 3.11.2016 Dauer: 4 Stunden 30 Minuten, erledigt von: Benedikt, Lukas
 * Übersicht über die Webseite erstellt
 * Startseite erstellt
@@ -111,8 +112,14 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Lukas: Profil Übersicht (Passwort zurücksetzen, E-Mail zurücksetzen, Allgemeine Informationen anzeigen)
 ![](http://image.prntscr.com/image/446ed1f9f7aa46008b874cb9b2b46087.jpg)
 
-### 4.11.2016 Dauer: 30 Minuten erledigt von: Benedikt
+***
+### 4.11.2016 Dauer: 30 Minuten, erledigt von: Benedikt
 * Festlegung der Themen: Bibel, Sport und Freizeit, Essen und Trinken, Geographie und Länder, Film, Zeit und Geschichte, Kunst und Design, Musik, TV, Politik, Wissenschaft,Tiere und Natur, Technik
 * Erstellung einer HTML Datei die über die Themenauswahl anzeigt
 * Änderung der user Datenbank um die Themen und eine Score Spalte
 Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema beinhalten 
+
+***
+### 8.11.2016 Dauer: 30 Minuten, erledigt von: Lukas
+* Passwort zurücksetzen realisiert, hierbei muss die E-Mail, das alte Password und das neue Password angegeben werden
+* Nächste Schritte: Passwort zurücksetzen testen, ob dies auch richtig funktioniert / "Angemeldet bleiben" mit Cookies realisieren, hierzu muss nur noch die login.php und die logout.php angepasst werden, index.php befindet sich bereits auf dem neuesten Stand
