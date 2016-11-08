@@ -123,3 +123,4 @@ Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema
 ### 8.11.2016 Dauer: 30 Minuten, erledigt von: Lukas
 * Passwort zurücksetzen realisiert, hierbei muss die E-Mail, das alte Password und das neue Password angegeben werden
 * Nächste Schritte: Passwort zurücksetzen testen, ob dies auch richtig funktioniert / "Angemeldet bleiben" mit Cookies realisieren, hierzu muss nur noch die login.php und die logout.php angepasst werden, index.php befindet sich bereits auf dem neuesten Stand
+* functions.php überarbeitet, die Funktion "add_question_to_db" hinzugefügt - muss noch getestet werden
