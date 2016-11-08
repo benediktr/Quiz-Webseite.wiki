@@ -129,4 +129,5 @@ Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema
 ### 8.11.2016 Dauer: 1 Stunde, erledigt von: Benedikt
 * Einarbeitung in die Normalisierung der Datenbak durch verschiedene Normen
 * Einarbeitung in die Strukturierung von Daten
-* Suche nach einer Lösung um die Datenbanken grafisch darzustellen
+* Suche nach einer Lösung um die Datenbanken grafisch darzustellen (Access oder Dia)
+Nächster Schritt: Grafische Darstellung der Datenbank erstellen. Datenbank umstrukturieren nach dem Norm( z.B. den Spielstand von der Datenbank der Benutzer entfernen und eine eigene Datenbank erstellen). Erstellung der Datenbank für die Fragen erstellen.
