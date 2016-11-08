@@ -117,7 +117,7 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Festlegung der Themen: Bibel, Sport und Freizeit, Essen und Trinken, Geographie und Länder, Film, Zeit und Geschichte, Kunst und Design, Musik, TV, Politik, Wissenschaft,Tiere und Natur, Technik
 * Erstellung einer HTML Datei die über die Themenauswahl anzeigt
 * Änderung der user Datenbank um die Themen und eine Score Spalte
-Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema beinhalten 
+* Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema beinhalten 
 
 ***
 ### 8.11.2016 Dauer: 30 Minuten, erledigt von: Lukas
@@ -130,4 +130,4 @@ Nächster Schritt: Erstellung der Datenbanken welche die Fragen für jedes Thema
 * Einarbeitung in die Normalisierung der Datenbak durch verschiedene Normen
 * Einarbeitung in die Strukturierung von Daten
 * Suche nach einer Lösung um die Datenbanken grafisch darzustellen (Access oder Dia)
-Nächster Schritt: Grafische Darstellung der Datenbank erstellen. Datenbank umstrukturieren nach dem Norm( z.B. den Spielstand von der Datenbank der Benutzer entfernen und eine eigene Datenbank erstellen). Erstellung der Datenbank für die Fragen erstellen.
+* Nächster Schritt: Grafische Darstellung der Datenbank erstellen. Datenbank umstrukturieren nach dem Norm( z.B. den Spielstand von der Datenbank der Benutzer entfernen und eine eigene Datenbank erstellen). Erstellung der Datenbank für die Fragen erstellen.
