@@ -87,7 +87,7 @@ Nächster gemeinsamer Schritt: Entwicklung eines Konzepts, welches die Anzahl de
 ![](http://image.prntscr.com/image/7c01ab9fd3e447e2b43b8d3ad95c9d0e.jpg)
 
 ***
-Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank holt.
+Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenbank zu holen.
 
 ***
 ### 2.11.2016 Dauer: 3 Stunden 40 Minuten, erledigt von: Lukas, Benedikt
