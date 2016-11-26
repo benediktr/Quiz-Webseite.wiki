@@ -131,3 +131,9 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Einarbeitung in die Strukturierung von Daten
 * Suche nach einer Lösung um die Datenbanken grafisch darzustellen (Access oder Dia)
 * Nächster Schritt: Grafische Darstellung der Datenbank erstellen. Datenbank umstrukturieren nach dem Norm( z.B. den Spielstand von der Datenbank der Benutzer entfernen und eine eigene Datenbank erstellen). Erstellung der Datenbank für die Fragen erstellen.
+
+***
+### 26.11.2016 Dauer: 1 Stunde, erledigt von: Benedikt
+* Neudesign der Datenbanken: Eine Datenbank enthält alle Fragen und die andere Datenbank einmal die Useraccounts und den Punktestand
+* Grafisches darstellen mit Dia (siehe datenbankdesign.dia)
+* Nächster Schritt: Erstellung der Datenbank mit phpMyAdmin 
