@@ -137,3 +137,12 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Neudesign der Datenbanken: Eine Datenbank enthält alle Fragen und die andere Datenbank einmal die Useraccounts und den Punktestand
 * Grafisches darstellen mit Dia (siehe datenbankdesign.dia)
 * Nächster Schritt: Erstellung der Datenbank mit phpMyAdmin 
+
+***
+### 29.11.2016 Dauer: 30 Minuten erledigt von: Benedikt
+* Erstellung neuer Datenbanken 
+* Änderung der bereits vorhandenen
+* Nächster Schritt: Füllen der question-Datenbank mit Testfragen
+
+***
+Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die Fragen aus der Datenbank holt. Entwicklung eines graphischen Designs für die Webseiten. 
