@@ -145,4 +145,10 @@ Nächster gemeinsamer Schritt: Überlegung der Skripte um Daten aus der Datenban
 * Nächster Schritt: Füllen der question-Datenbank mit Testfragen
 
 ***
-Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die Fragen aus der Datenbank holt. Entwicklung eines graphischen Designs für die Webseiten. 
+Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die Fragen aus der Datenbank holt. Entwicklung eines graphischen Designs für die Webseiten.
+
+***
+### 16.11.2016 - 30.11.2016 Dauer: ~10 Stunden, erledigt von: Lukas
+* Kleiner Zwischenschritt, HTML/CSS
+* Mit HTML/CSS herumexperimentiert, nun ist es kein Problem mehr mit PHP zusammenzufügen
+* Nächster Schritt: provisorisch die gesamte Webseite aufbauen und mit PHP zu vollenden (Abschließung der Webseite in voraussehbarer Zeit!)
