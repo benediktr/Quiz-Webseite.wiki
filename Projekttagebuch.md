@@ -152,3 +152,7 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 * Kleiner Zwischenschritt, HTML/CSS
 * Mit HTML/CSS herumexperimentiert, nun ist es kein Problem mehr mit PHP zusammenzufügen
 * Nächster Schritt: provisorisch die gesamte Webseite aufbauen und mit PHP zu vollenden (Abschließung der Webseite in voraussehbarer Zeit!)
+
+***
+### 10.11.2016 Dauer: 35 Minuten Erledigt von :Benedikt
+* Erstellung einer Zeichnung mit den grafischen Konzepts der Benutzeroberfläche
