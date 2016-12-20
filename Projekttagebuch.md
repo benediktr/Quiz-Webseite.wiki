@@ -160,4 +160,4 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 ***
 ### 13.12.2016 Dauer:1 Stunde Erledigt von: Lukas und Benedikt
 * Gestaltung der Login Webseite mit CSS und HTML
-* Erste Versuche 
+* Erste Versuche Datei: indexTest.html
