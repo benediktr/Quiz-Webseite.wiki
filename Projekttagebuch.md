@@ -166,3 +166,8 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 ### 20.12.2016 Dauer 1 Stunde und 30 Minuten Erledigt von : Benedikt
 * Erstellung eines Zweiten Designentwurf der Login Webseite siehe. format_entwurf2.css
 * Nächster Schritt: Designen der anderen Webseiten
+
+***
+### 20.12.2016 Dauer 2 Stunde, erledigt von: Lukas
+* Fertigstellung der login.php, nun fehlerfrei
+* Nächster Schritt: Erarbeitung der anderen Funktionen, fragen auslesen, fragen einfügen
