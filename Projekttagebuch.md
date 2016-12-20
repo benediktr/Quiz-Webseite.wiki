@@ -161,3 +161,8 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 ### 13.12.2016 Dauer:1 Stunde Erledigt von: Lukas und Benedikt
 * Gestaltung der Login Webseite mit CSS und HTML
 * Erste Versuche Datei: indexTest.html
+
+***
+### 20.12.2016 Dauer 1 Stunde und 30 Minuten Erledigt von : Benedikt
+* Erstellung eines Zweiten Designentwurf der Login Webseite siehe. format_entwurf2.css
+* Nächster Schritt: Designen der anderen Webseiten
