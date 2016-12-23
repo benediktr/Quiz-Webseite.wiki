@@ -171,3 +171,11 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 ### 20.12.2016 Dauer 2 Stunde, erledigt von: Lukas
 * Fertigstellung der login.php, nun fehlerfrei
 * Nächster Schritt: Erarbeitung der anderen Funktionen, fragen auslesen, fragen einfügen
+
+***
+### 23.12.2016 Dauer: 4 Stunden und 30 Minuten erledigt von:Lukas und Benedikt
+* Positionierung des Logins Button in der Registierungsbox
+* Auswählungen und Bearbeiten von Bildern zu den jeweiligen Themenbereichen
+* Erstellung einer grafischen Darstellung der Themengebieten auf der Startseite
+* Auslesung des Usernamen aus der Datenbank per ID des Users
+
