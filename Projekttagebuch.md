@@ -179,3 +179,14 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 * Erstellung einer grafischen Darstellung der Themengebieten auf der Startseite
 * Auslesung des Usernamen aus der Datenbank per ID des Users
 
+***
+### 12.01.2017 Dauer: 4 Stunden und 30 Minuten erlidigt von: Lukas und Benedikt
+* Layoutoptimierungungen
+* Hinzufügen von Auswahl-Buttons auf der Index2 Seite
+* Diverse Fehlerbehebung (Bilder) 
+* Erstellung eines Ablaufplan der Fragen-Seite (siehe dia Datei)
+* Erstellung der Fragen Hinzufügen Seite
+
+Nächste Schritte:
+Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
+
