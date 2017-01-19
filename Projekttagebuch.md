@@ -180,7 +180,7 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 * Auslesung des Usernamen aus der Datenbank per ID des Users
 
 ***
-### 12.01.2017 Dauer: 4 Stunden und 30 Minuten erlidigt von: Lukas und Benedikt
+### 12.01.2017 Dauer: 4 Stunden und 30 Minuten erledigt von: Lukas und Benedikt
 * Layoutoptimierungungen
 * Hinzufügen von Auswahl-Buttons auf der Index2 Seite
 * Diverse Fehlerbehebung (Bilder) 
@@ -190,3 +190,12 @@ Nächster gemeinsamer Schritt: Gemeinsame Entwicklung des Skripts, welches die F
 Nächste Schritte:
 Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
 
+***
+### 19.01.2017 Dauer: 2 Stunden, erledigt von: Lukas
+* Komplette Neugestaltung des Layouts, so ist jetzt die Themenvorschau auf der Startseite
+* Die gesamte Seite hat einen neuen Hintergrund erhalten
+* Es wurde eine Navigationsleiste hinzugefügt, um die Darstellung zu verbessern
+* Die Buttons haben ein neues Layout erhalten
+* Nächste Schritte: die Funktion für das Fragen hinzufügen fertigstellen und Profil Übersicht (inklusive die Statistiken) hinzufügen, danach geht es dann in Richtung "Quiz Starten" erstellen
+* Problemstellung: eine Blacklist für die Fragen in die Datenbank einzuspeisen, hierbei wäre eine Array perfekt - das heißt, wir müssen uns erst einmal anschauen, ob dies überhaupt geht
+* Anmerkung: das Layout muss noch etwas verbessert werden, so ist es derzeitig etwas zu dunkel 
