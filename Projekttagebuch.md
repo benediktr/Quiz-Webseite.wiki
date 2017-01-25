@@ -199,3 +199,10 @@ Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
 * Nächste Schritte: die Funktion für das Fragen hinzufügen fertigstellen und Profil Übersicht (inklusive die Statistiken) hinzufügen, danach geht es dann in Richtung "Quiz Starten" erstellen
 * Problemstellung: eine Blacklist für die Fragen in die Datenbank einzuspeisen, hierbei wäre eine Array perfekt - das heißt, wir müssen uns erst einmal anschauen, ob dies überhaupt geht
 * Anmerkung: das Layout muss noch etwas verbessert werden, so ist es derzeitig etwas zu dunkel 
+
+***
+### 25.01.2017 Dauer:1 Stunde , erledigt von: Benedikt
+* Erstellung des Skriptes um die Bestenliste anzuzeigen
+* Die userid und der Score werden aus der Datenbank geholt
+*Jedoch um der username anhand der userid noch aus der user_accounts geholt werden
+ 
