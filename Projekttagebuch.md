@@ -204,5 +204,12 @@ Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
 ### 25.01.2017 Dauer:1 Stunde , erledigt von: Benedikt
 * Erstellung des Skriptes um die Bestenliste anzuzeigen
 * Die userid und der Score werden aus der Datenbank geholt
-*Jedoch um der username anhand der userid noch aus der user_accounts geholt werden
+* Jedoch um der username anhand der userid noch aus der user_accounts geholt werden
+
+***
+### 26.01.2017 Dauer:30 Minuten, erledigt von: Benedikt
+* Fertigstellung des Bestenliste Skripts
+* Es wird der Platz, der Name und der Score angezeigt
+* Für den aktuell eingeloggten Benutzer wird nicht der Benutzername sondern "Du" angezeigt
+* Die Grafik müsste mit CSS noch angepasst werden
  
