@@ -199,17 +199,33 @@ Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
 * Nächste Schritte: die Funktion für das Fragen hinzufügen fertigstellen und Profil Übersicht (inklusive die Statistiken) hinzufügen, danach geht es dann in Richtung "Quiz Starten" erstellen
 * Problemstellung: eine Blacklist für die Fragen in die Datenbank einzuspeisen, hierbei wäre eine Array perfekt - das heißt, wir müssen uns erst einmal anschauen, ob dies überhaupt geht
 * Anmerkung: das Layout muss noch etwas verbessert werden, so ist es derzeitig etwas zu dunkel 
+***
+
+Das neue Design befindet sich in dem Unterordner Projekt. Das alte Design in dem Unterordner Quiz. 
+Jedoch haben wir uns entschieden an das alte Design zu erstmals zu behalten um das Projekt technisch fertigzustellen.
+Und später dann am Design arbeiten. 
 
 ***
-### 25.01.2017 Dauer:1 Stunde , erledigt von: Benedikt
+### 25.01.2017 Dauer: 1 Stunde , erledigt von: Benedikt
 * Erstellung des Skriptes um die Bestenliste anzuzeigen
 * Die userid und der Score werden aus der Datenbank geholt
 * Jedoch um der username anhand der userid noch aus der user_accounts geholt werden
 
 ***
-### 26.01.2017 Dauer:30 Minuten, erledigt von: Benedikt
+### 26.01.2017 Dauer: 30 Minuten, erledigt von: Benedikt
 * Fertigstellung des Bestenliste Skripts
 * Es wird der Platz, der Name und der Score angezeigt
 * Für den aktuell eingeloggten Benutzer wird nicht der Benutzername sondern "Du" angezeigt
 * Die Grafik müsste mit CSS noch angepasst werden
+***
+Nächsten Schritte:
+* Fertigstellung der Profilübersicht, welches Benedikt übernimmt
+* Fertigstellung des Hinzufügen von Fragen, welches Lukas übernimmt
+* Sind diese Aufgaben erledigt, werden das Spiel entwickelt
+***
+### 22.02.2017 erledigt von Benedikt
+* Lösung zur Blacklist: In der Score Datenbank wird jeweils die ID der zuletzt beantworteten Frage gespeichert.
+  Um eine zufällige Reihenfolge zu gewähren, könnte man immer pro Spieldurchgang 10 Fragen aus der Datenbank holen und   dies in einer zufälligen Reihenfolge beantworten lassen. Danach wird die Nummer in der Datenbank um 10 erhöht. Beim nächsten Spieldurchgang werden dann wieder die nächsten 10 Fragen geholt.
+
+
  
