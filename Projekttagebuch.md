@@ -231,5 +231,12 @@ Und später dann am Design arbeiten.
 * Erstellung des HTML Teils der Seite Profilübersicht
 Nächster Schritt: Erstellung des PHP Teils
 
+***
+### 24.02.2017 Dauer 1 Stunde, erledigt von: Benedikt
+* Erweiterung des stats.php Skripts um den PHP teil
+* Es werden aktuell der Score des users und die jeweilig beantworteten Fragen aller anderen Themenbereiche angezeigt
+* Nächster Schritt:
+* Um ein Fortschritt in Prozent anzuzeigen müsst noch die Anzahl der Fragen aus der question-Datenbank geholt werden  
+
 
  
