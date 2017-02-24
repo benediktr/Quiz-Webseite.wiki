@@ -218,11 +218,13 @@ Und später dann am Design arbeiten.
 * Für den aktuell eingeloggten Benutzer wird nicht der Benutzername sondern "Du" angezeigt
 * Die Grafik müsste mit CSS noch angepasst werden
 ***
+###
 Nächsten Schritte:
 * Fertigstellung der Profilübersicht, welches Benedikt übernimmt
 * Fertigstellung des Hinzufügen von Fragen, welches Lukas übernimmt
 * Sind diese Aufgaben erledigt, werden das Spielprinzip entwickelt
 ***
+
 ### 22.02.2017 Dauer: 30 min, erledigt von: Benedikt
 * Lösung zur Blacklist: In der Score Datenbank wird jeweils die ID der zuletzt beantworteten Frage gespeichert.
   Um eine zufällige Reihenfolge zu gewähren, könnte man immer pro Spieldurchgang 10 Fragen aus der Datenbank holen und   dies in einer zufälligen Reihenfolge beantworten lassen. Danach wird die Nummer in der Datenbank um 10 erhöht. Beim nächsten Spieldurchgang werden dann wieder die nächsten 10 Fragen geholt.
