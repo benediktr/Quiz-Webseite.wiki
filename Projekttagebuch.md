@@ -238,5 +238,9 @@ Nächster Schritt: Erstellung des PHP Teils
 * Nächster Schritt:
 * Um ein Fortschritt in Prozent anzuzeigen müsst noch die Anzahl der Fragen aus der question-Datenbank geholt werden  
 
-
+***
+### 27.02.2017 Dauer: 1 Stunde 40 Minuten erledigt von: Benedikt
+* Fehlersuche zur Behebung des Problems ( siehe Issues #4 )
+* Sortierung des CSS Files für index.html, Login.php und Register.php
+* Nächster Schritt: Sortierung für alle Files, Lukas schaut sich den Fehler an 
  
