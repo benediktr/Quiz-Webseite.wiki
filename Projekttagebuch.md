@@ -245,8 +245,12 @@ Nächster Schritt: Erstellung des PHP Teils
 * Nächster Schritt: Sortierung für alle Files, Lukas schaut sich den Fehler an 
 
 ***
-### 01.03.2017 Dauer: 1 Stunde erledigt von: Benedikt
+### 01.03.2017 Dauer: 3 Stunde erledigt von: Benedikt
 * Restliche Sortierung des Stylesheet für alle HTML Seiten 
 * Auslagerung in seitenspezifische Stylesheets
 * Kommentierung der Stylesheets
- 
+* Behebung des Problems ( Issue #4 ) siehe Kommentierung
+* Umdesignen der Question Datenbank: Die Kategorien einfach, mittel und schwer fallen weg. Es gibt je Themenbereich eine Kategorie. Das Hinzufügen von Schwerigkeitenskategorien wäre eine Erweiterungsmögichkeit
+* Erweiterung des Profilübersicht Skripts: Es wird die Anzahl des Vorhandenen Fragen aus der Questions Datenbank geholt
+* Um eine 'Devision by zero' zu verhindern wird geprüft ob eins der Werte ( beantwortete Fragen, max. Anzahl der verfügbare Fragen) null ist, wenn nicht wird der Prozentsatz berechnet und angzeigt, ansonsten wird null angezeigt. 
+* Nächster Schritt: Testen der Profilübersicht. Beginn mit dem Spielprinzip
