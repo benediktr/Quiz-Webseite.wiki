@@ -254,3 +254,8 @@ Nächster Schritt: Erstellung des PHP Teils
 * Erweiterung des Profilübersicht Skripts: Es wird die Anzahl des Vorhandenen Fragen aus der Questions Datenbank geholt
 * Um eine 'Devision by zero' zu verhindern wird geprüft ob eins der Werte ( beantwortete Fragen, max. Anzahl der verfügbare Fragen) null ist, wenn nicht wird der Prozentsatz berechnet und angzeigt, ansonsten wird null angezeigt. 
 * Nächster Schritt: Testen der Profilübersicht. Beginn mit dem Spielprinzip
+
+***
+### 01.03.2017 Dauer: 2 Stunde, erledigt von: Lukas
+* Aufbau der "Fragen Hinzufügen" Seite (zu 90% fertig)
+* Nächster Schritt: sämtliche Daten von Benedikt zusammenfassen und dann am Spielprinzip arbeiten
