@@ -243,4 +243,10 @@ Nächster Schritt: Erstellung des PHP Teils
 * Fehlersuche zur Behebung des Problems ( siehe Issues #4 )
 * Sortierung des CSS Files für index.html, Login.php und Register.php
 * Nächster Schritt: Sortierung für alle Files, Lukas schaut sich den Fehler an 
+
+***
+### 01.03.2017 Dauer: 1 Stunde erledigt von: Benedikt
+* Restliche Sortierung des Stylesheet für alle HTML Seiten 
+* Auslagerung in seitenspezifische Stylesheets
+* Kommentierung der Stylesheets
  
