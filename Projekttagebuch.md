@@ -259,3 +259,8 @@ Nächster Schritt: Erstellung des PHP Teils
 ### 01.03.2017 Dauer: 2 Stunde, erledigt von: Lukas
 * Aufbau der "Fragen Hinzufügen" Seite (zu 90% fertig)
 * Nächster Schritt: sämtliche Daten von Benedikt zusammenfassen und dann am Spielprinzip arbeiten
+
+***
+### 02.03.2017 Dauer: 30 Minuten erledigt von: Benedikt
+* Erstellung eines Skripts, in welchem der User über RadioButton den Themenbereich auswählen kann, welchen er Spielen will
+* Nächster Schritt : Entwicklung des Spielprinzip
