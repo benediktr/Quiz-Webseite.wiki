@@ -199,8 +199,8 @@ Fragen hinzufügen fertigstellen, Erstellung der Fragen-Seite
 * Nächste Schritte: die Funktion für das Fragen hinzufügen fertigstellen und Profil Übersicht (inklusive die Statistiken) hinzufügen, danach geht es dann in Richtung "Quiz Starten" erstellen
 * Problemstellung: eine Blacklist für die Fragen in die Datenbank einzuspeisen, hierbei wäre eine Array perfekt - das heißt, wir müssen uns erst einmal anschauen, ob dies überhaupt geht
 * Anmerkung: das Layout muss noch etwas verbessert werden, so ist es derzeitig etwas zu dunkel 
-***
 
+***
 Das neue Design befindet sich in dem Unterordner Projekt. Das alte Design in dem Unterordner Quiz. 
 Jedoch haben wir uns entschieden an das alte Design zu erstmals zu behalten um das Projekt technisch fertigzustellen.
 Und später dann am Design arbeiten. 
