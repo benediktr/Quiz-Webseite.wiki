@@ -264,3 +264,12 @@ Nächster Schritt: Erstellung des PHP Teils
 ### 02.03.2017 Dauer: 30 Minuten erledigt von: Benedikt
 * Erstellung eines Skripts, in welchem der User über RadioButton den Themenbereich auswählen kann, welchen er Spielen will
 * Nächster Schritt : Entwicklung des Spielprinzip
+
+***
+### 03.03.2017 Dauer: 1 Stunde  erledigt von: Benedikt
+* Kurzer Test von von Der Profilübersicht ( Noch nicht komplett da noch die Fragen fehlen )
+* Die Idee des Spielprinzips: eine Skript das sich immer wieder selbst aufruft und das 10 Mal, dann kommt eine Übersicht über den Fortschritt und dann wiederholt es sich
+* Entwicklung der Festlegung von Variablen die den vorher Festgelegten Themenberich beinhalten, dies soll nur bei Spielbegin aufgerufen werden
+* Das Holen der ID von der zuletzt beantworteten Frage aus der Datenbank.
+* Problemstellung: Hat der Nutzer noch kein Thema ausgewählt, wiede eine Link zurück zur Auswahl angezeigt, jedoch auch die Fehlermeldungen
+* Nächster Schritt: hinzufügen von Fragen, Testen von der Profilübersicht, Weiterentwicklung des Spielprinzips von Lukas oder Benedikt
