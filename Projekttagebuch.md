@@ -272,4 +272,11 @@ Nächster Schritt: Erstellung des PHP Teils
 * Entwicklung der Festlegung von Variablen die den vorher Festgelegten Themenberich beinhalten, dies soll nur bei Spielbegin aufgerufen werden
 * Das Holen der ID von der zuletzt beantworteten Frage aus der Datenbank.
 * Problemstellung: Hat der Nutzer noch kein Thema ausgewählt, wiede eine Link zurück zur Auswahl angezeigt, jedoch auch die Fehlermeldungen
-* Nächster Schritt: hinzufügen von Fragen, Testen von der Profilübersicht, Weiterentwicklung des Spielprinzips von Lukas oder Benedikt
+* Nächster Schritt: Hinzufügen von Fragen, Testen von der Profilübersicht, Weiterentwicklung des Spielprinzips von Lukas oder Benedikt
+
+***
+### 06.03.2017 Dauer: 45 Minuten erledigt von: Benedikt
+* Erweiterung des Game Skripts:
+* Holen der Fragen aus der Datenbank
+* Anzeigen der Antworten mit Radio Buttons
+* Nächster Schritt: Zufällige Anortnung der Antworten
