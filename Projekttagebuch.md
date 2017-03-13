@@ -288,5 +288,5 @@ Nächster Schritt: Erstellung des PHP Teils
 * Nächster Schritt: Genauere Planung und Designen des Skriptes mit Dia , da es sich als komplexer herausgestellt hat#
 
 ***
-### 13.03.2017 Dauer: 1 Stunde und 20 Minuten erledigt von: Benedikt
+### 13.03.2017 Dauer: 1 Stunde und 10 Minuten erledigt von: Benedikt
 * Umgestaltung des UML Diagramm des Spielablaufs
