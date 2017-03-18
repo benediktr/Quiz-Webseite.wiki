@@ -290,3 +290,18 @@ Nächster Schritt: Erstellung des PHP Teils
 ***
 ### 13.03.2017 Dauer: 1 Stunde und 10 Minuten erledigt von: Benedikt
 * Umgestaltung des UML Diagramm des Spielablaufs
+
+***
+### 15.03.2017 - 18.03.2017 Dauer: 9 Stunden, erledigt von: Lukas
+* Das Project ist nun unter est-quiz.bplaced.com erreichbar
+* Fragen können jetzt hinzugefügt werden, hierbei kann man das Thema, die Frage, eine richtige und drei falsche Antworten angeben
+* Die Profilübersicht, welche Benedikt bereits gemacht hatte, wurde hier zusammengeführt (Anpassung an die neue Datenbank -> später mehr dazu)
+* Allgemeine Veränderung der Datenbank, um sie etwas übersichtlicher zu machen
+* Die User-Datenbank (Spalte) wurde verändert, so sind nun mehr Statistiken vorhanden, wie z.B, wie viele Fragen bereits beantwortet oder auch hinzugefügt wurden
+* Was noch gemacht werden muss: 
+* Profilübersicht mit Prozenten erweitern (wie viel Prozent der Fragen beantwortet wurden)
+* Den Counter für die hinzugefügten Fragen (hier unterlief ein Fehler, welcher sich nicht lösen möchte - sollte nicht mehr allzu lange dauern)
+* Ein Adminpanel (nicht jeder soll Fragen ohne Bestätigung hinzufügen dürfen)
+* Die Rangliste muss noch zusammengeführt werden (Benedikt hat diese bereits erstellt, es muss nur noch an die Datenbank angepasst werden)
+* Das Spielprinzip -> Sollte nicht mehr allzu lange dauern (voraussichtlich ist es Montag soweit fertig)
+* Das Design wird noch verbessert, das man die Seite auch besser auf der mobilen Ansicht bedienen kann (Soweit fertig, muss nur noch gegen das alte ausgetauscht werden -> erst nach dem Spielprinzip)
