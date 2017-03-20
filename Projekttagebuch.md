@@ -279,17 +279,24 @@ Nächster Schritt: Erstellung des PHP Teils
 * Erweiterung des Game Skripts:
 * Holen der Fragen aus der Datenbank
 * Anzeigen der Antworten mit Radio Buttons
-* Nächster Schritt: Zufällige Anortnung der Antworten
+* Nächster Schritt: Zufällige Anordnung der Antworten
 
 ***
 ### 07.03.2017 Dauer:45 Minuten erledigt von: Benedikt
 * Umstellen der Variablen im Spiel Skript auf SESSION Variablen um sie bei den wiederaufrufen zu haben
-* Kleine Änderungen: wie Zentierung des Textes der Webseite, Kommentierung des Codes , ...
+* Kleine Änderungen: wie Zentrierung des Textes der Webseite, Kommentierung des Codes , ...
 * Nächster Schritt: Genauere Planung und Designen des Skriptes mit Dia , da es sich als komplexer herausgestellt hat#
 
 ***
 ### 13.03.2017 Dauer: 1 Stunde und 10 Minuten erledigt von: Benedikt
 * Umgestaltung des UML Diagramm des Spielablaufs
+
+***
+###14.03.2017 Dauer: 1 Stunde, erledigt von: Lukas
+* Umgestaltung der Datenbank
+* Somit ist nun alles auf einer Datenbank ausgelagert, welches den Zugriff auf die Dateien erleichtern sollte
+* Jedes Themengebiet hat nun seine eigene Tabelle
+* Die Tabelle ist wie folgend aufgeteilt: id | question | right_answer | wrong_answer_1 | wrong_answer_2 | wrong_answer_3
 
 ***
 ### 15.03.2017 - 18.03.2017 Dauer: 9 Stunden, erledigt von: Lukas
