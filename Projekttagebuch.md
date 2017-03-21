@@ -4,12 +4,10 @@ Hinweis: Aufgetretene Probleme werden in dem Bereich Issues protokolliert
 * Erstellung eines Zeitplans für die Projektplanung
 
 ***
-
 ### 27.09.2016 Dauer: 5 Minuten, erledigt von: Benedikt, Lukas
 * Die Entscheidung getroffen das Projekt mit HTML5, CSS, der Datenbank MySQL und PHP technisch umzusetzen
 
 ***
-
 ### 4.10.2016 Dauer: 30 Minuten, erledigt von: Benedikt, Lukas
 * Aufteilung von PHP (Lukas) und MySQL (Benedikt)
 * Festlegung des nächsten Schritt:  
@@ -312,3 +310,23 @@ Nächster Schritt: Erstellung des PHP Teils
 * Die Rangliste muss noch zusammengeführt werden (Benedikt hat diese bereits erstellt, es muss nur noch an die Datenbank angepasst werden)
 * Das Spielprinzip -> Sollte nicht mehr allzu lange dauern (voraussichtlich ist es Montag soweit fertig)
 * Das Design wird noch verbessert, das man die Seite auch besser auf der mobilen Ansicht bedienen kann (Soweit fertig, muss nur noch gegen das alte ausgetauscht werden -> erst nach dem Spielprinzip)
+
+### 20.03.2017 Dauer: 6 Minuten, erledigt von: Benedikt, Lukas
+* Kurze Auflistung was mittlerweile alles funktioniert:
+* Es ist möglich einen Account zu erstellen
+* Es ist möglich sich einzuloggen
+* Man kann sich ausloggen
+* Man hat eine Profilübersicht, in welcher diverse Statistiken und Daten angezeigt werden
+* Man kann sich eine Rangliste der besten 10 Spieler anschauen, hierbei wird sie so angezeigt: rang | username | punktezahl 
+* Man kann, derzeitig nur mit der User-Gruppe "Admin", Fragen hinzufügen
+* Es ist bereits möglich das Spiel zu starten, jedoch ist die Anwendung noch nicht fertig
+* Was am 20.03.2017 gemacht wurde:
+* Die Anwendung um Fragen in die Datenbank einzufügen (addquestion.php) enthält nun auch ein Affenformular (Idee aus Bundy's Unterricht geklaut), ebenso ist es möglich das Formular zu resetten
+* Die Profilübersicht wurde so angepasst, das man nun die jeweiligen Scores sieht und wie viel Prozent der Fragen man bereits erledigt hat (Vorlage hierfür kam von Benedikt)
+* Ein Adminpanel wurde hinzugefügt, in welcher nur User mit der User-Gruppe "Admin" Zugang haben, allen anderen wird die Seite nicht angezeigt
+* Das Spielprinzip wird derzeitig von Benedikt gemacht (game.php und play.php), jedoch noch nicht ganz fertig - geschätzter Zeitaufwand für die Fertigstellung: 2 Stunden
+* Was noch gemacht werden muss:
+* Das Adminpanel, hier werden eingereichte Fragen und die User angezeigt - somit soll man die Möglichkeit haben, die Fragen in die Datenbank aufzunehmen oder nicht und User zu befördern oder degradieren (es ist geplant eine zweite User Gruppe zu erstellen, welche die Möglichkeit haben Fragen direkt ohne Bestätigung hinzuzufügen)
+* Das Spielprinzip, hierbei müssen wir die Antwort Möglichkeiten noch zufällig ausgeben, da derzeitig alles nach der Reihenfolge: right_answer, wrong_anwer_1, wrong_anwer_2 und wrong_anwer_3 ausgegeben wird
+* Sobald dies alles erledigt ist, kümmern wir uns noch um ein Design, welches der Webseite ein gutes Aussehen verpassen sollte und auch auf Mobilen Geräten einwandfrei funktioniert
+* Danach geht es dann ans Testen, es sollten möglichst alle Fehler aus dem Spiel entfernt werden, bevor wir die Dokumentation anfertigen (geschätzte Dauer: nicht mehr als eine Woche)
