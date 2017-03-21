@@ -311,7 +311,8 @@ Nächster Schritt: Erstellung des PHP Teils
 * Das Spielprinzip -> Sollte nicht mehr allzu lange dauern (voraussichtlich ist es Montag soweit fertig)
 * Das Design wird noch verbessert, das man die Seite auch besser auf der mobilen Ansicht bedienen kann (Soweit fertig, muss nur noch gegen das alte ausgetauscht werden -> erst nach dem Spielprinzip)
 
-### 20.03.2017 Dauer: 6 Minuten, erledigt von: Benedikt, Lukas
+***
+### 20.03.2017 Dauer: Stunden, erledigt von: Benedikt, Lukas
 * Kurze Auflistung was mittlerweile alles funktioniert:
 * Es ist möglich einen Account zu erstellen
 * Es ist möglich sich einzuloggen
