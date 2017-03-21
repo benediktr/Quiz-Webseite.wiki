@@ -290,7 +290,7 @@ Nächster Schritt: Erstellung des PHP Teils
 * Umgestaltung des UML Diagramm des Spielablaufs
 
 ***
-###14.03.2017 Dauer: 1 Stunde, erledigt von: Lukas
+### 14.03.2017 Dauer: 1 Stunde, erledigt von: Lukas
 * Umgestaltung der Datenbank
 * Somit ist nun alles auf einer Datenbank ausgelagert, welches den Zugriff auf die Dateien erleichtern sollte
 * Jedes Themengebiet hat nun seine eigene Tabelle
