@@ -337,4 +337,4 @@ Nächster Schritt: Erstellung des PHP Teils
 * Umstellung auf das neue Design
 * Letzte Dinge die noch Fehlen: 
 * Spielprinzip (arbeitet derzeitig Benedikt daran)
-* Adminpanel (sollte entweder am Donnerstag (23.03) oder am Freitag (24.03) fertig sein
+* Adminpanel (sollte entweder am Donnerstag (23.03) oder am Freitag (24.03) fertig sein)
