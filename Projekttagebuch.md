@@ -331,3 +331,10 @@ Nächster Schritt: Erstellung des PHP Teils
 * Das Spielprinzip, hierbei müssen wir die Antwort Möglichkeiten noch zufällig ausgeben, da derzeitig alles nach der Reihenfolge: right_answer, wrong_anwer_1, wrong_anwer_2 und wrong_anwer_3 ausgegeben wird
 * Sobald dies alles erledigt ist, kümmern wir uns noch um ein Design, welches der Webseite ein gutes Aussehen verpassen sollte und auch auf Mobilen Geräten einwandfrei funktioniert
 * Danach geht es dann ans Testen, es sollten möglichst alle Fehler aus dem Spiel entfernt werden, bevor wir die Dokumentation anfertigen (geschätzte Dauer: nicht mehr als eine Woche)
+
+***
+### 22.03.2017 Dauer: 4 Stunde, erledigt von: Lukas
+* Umstellung auf das neue Design
+* Letzte Dinge die noch Fehlen: 
+* Spielprinzip (arbeitet derzeitig Benedikt daran)
+* Adminpanel (sollte entweder am Donnerstag (23.03) oder am Freitag (24.03) fertig sein
