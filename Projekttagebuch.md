@@ -338,3 +338,10 @@ Nächster Schritt: Erstellung des PHP Teils
 * Letzte Dinge die noch Fehlen: 
 * Spielprinzip (arbeitet derzeitig Benedikt daran)
 * Adminpanel (sollte entweder am Donnerstag (23.03) oder am Freitag (24.03) fertig sein)
+
+***
+### 23.03.2017 Dauer: 20 Minuten, erledigt von: Lukas
+* Festlegung einer Domain (so ist die Webseite nun auch per quiz-project.tk erreichbar)
+* Einen Fehler behoben, welcher den Counter für das Fragen hinzufügen trotz einer nicht erfolgreich hinzugefügten Frage erhöht hat
+* Ein paar Textverbesserungen (Rechtschreibfehler etc.)
+* Nächste Etappe: Adminpanel fertigstellen, voraussichtlich am 24.03.2017 fertig
