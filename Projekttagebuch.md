@@ -345,3 +345,12 @@ Nächster Schritt: Erstellung des PHP Teils
 * Einen Fehler behoben, welcher den Counter für das Fragen hinzufügen trotz einer nicht erfolgreich hinzugefügten Frage erhöht hat
 * Ein paar Textverbesserungen (Rechtschreibfehler etc.)
 * Nächste Etappe: Adminpanel fertigstellen, voraussichtlich am 24.03.2017 fertig
+
+***
+### 23.03.2017 Dauer: 1 Stunde, erledigt von: Benedikt
+* Auslagerung des Anzeigen der richtigen Antwort und die con Nutzer angeklickte Antwort in eine seperate
+Datei game_results.php dies erleichtert die Programmierung
+* In dem Skript game_results.php wird die vom Nutzer ausgewählt Antowrt angezeigt 
+* Erarbeitung des Algorithmus zur zufälligen Anordnug der Antwortmöglchkeiten:
+In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor eine reingeschreiben wird, wird geprüft ob sie nicht schon in den vorherigen Feldern steht. So sollen Antwortmöglichkeiten nach den Zahlen im Array angezeigt werden
+* Nächste Schritte: Fertigstellung des Algorithmus, das Ergebnis in die Datenbank schreiben, Erstellen der Übersicht über die richtigen und Falschen Fragen, welches alle 10 Durchläufe angezeigt wird
