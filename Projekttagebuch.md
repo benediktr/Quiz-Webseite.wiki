@@ -370,5 +370,5 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ***
 ### 25.03.2017 Dauer: 1 Stunden, erledigt von: Lukas
 * Nachtrag:
-* Adminpanel ist soweit fertig, das einzigste was noch nicht so funktioniert wie es soll, das ist editieren von eingreichten Fragen (hierbei handelt es sich um einen kleinen Datenbankfehler innerhalb des PHP-Files, jedoch ist die derzeitige Behebung aufgrund von Internetproblemen (zu langsam um was auf den Server zu laden) nicht möglich)
+* Adminpanel ist soweit fertig, das einzige was noch nicht so funktioniert wie es soll, ist das editieren von eingereichten Fragen (hierbei handelt es sich um einen kleinen Datenbankfehler innerhalb des PHP-Files, jedoch ist die derzeitige Behebung aufgrund von Internetproblemen (zu langsam um was auf den Server zu laden) nicht möglich)
 * Vermutliche Fertigstellung des Adminpanels: heute Abend (25.03.2017)
