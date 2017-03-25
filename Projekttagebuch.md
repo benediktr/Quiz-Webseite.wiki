@@ -368,13 +368,13 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Voraussichtlich fertig am Sonntag den 26.03.2017
 
 ***
-### 25.03.2017 Dauer: 1 Stunden, erledigt von: Lukas
-* Nachtrag:
+### 25.03.2017 Dauer: 1:30 Stunden, erledigt von: Lukas
+* Erster Nachtrag:
 * Adminpanel ist soweit fertig, das einzige was noch nicht so funktioniert wie es soll, ist das editieren von eingereichten Fragen (hierbei handelt es sich um einen kleinen Datenbankfehler innerhalb des PHP-Files, jedoch ist die derzeitige Behebung aufgrund von Internetproblemen (zu langsam um was auf den Server zu laden) nicht möglich)
 * Vermutliche Fertigstellung des Adminpanels: heute Abend (25.03.2017)
 
 ***
 ### 25.03.2017 Dauer: 2 Stunden, erledigt von: Lukas
-* 2. Nachtrag:
+* Zweiter Nachtrag:
 * Das Problem hatte sich als komplexer herausgestellt, als anfangs gedacht - jedoch nach vielen Hilfsvariablen, etlichen "echos" und nach viel Schokolade habe ich es endlich gelöst
 * Das Adminpanel ist nun voll funktionstüchtig 
