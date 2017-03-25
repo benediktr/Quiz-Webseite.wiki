@@ -354,3 +354,15 @@ Datei game_results.php dies erleichtert die Programmierung
 * Erarbeitung des Algorithmus zur zufälligen Anordnug der Antwortmöglchkeiten:
 In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor eine reingeschreiben wird, wird geprüft ob sie nicht schon in den vorherigen Feldern steht. So sollen Antwortmöglichkeiten nach den Zahlen im Array angezeigt werden
 * Nächste Schritte: Fertigstellung des Algorithmus, das Ergebnis in die Datenbank schreiben, Erstellen der Übersicht über die richtigen und Falschen Fragen, welches alle 10 Durchläufe angezeigt wird
+
+***
+### 25.03.2017 Dauer: 2 Stunden, erledigt von: Lukas
+* Das Adminpanel ist soweit fertig, derzeitige Features:
+* Löschen von Accounts
+* Degradieren von Accounts (von Admin zu User)
+* Befördern von Accounts (von User zu Admin)
+* Noch nicht möglich, aufgrund eines kleinen Fehlers (sollte demnächst ausgebessert werden):
+* Hinzufügen von eingereichten Fragen, per ID (jede eingereichte Frage bekommt eine einzigartige ID)
+* Nächste Schritte: 
+* Das Einreichen von Fragen vollends ermöglichen (bereits möglich aber noch ein kleiner Anzeigefehler vorhanden & es muss noch was am Adminpanel abgeändert werden (so z.B. der Counter für die Hinzugefügten Fragen))
+* Voraussichtlich fertig am Sonntag den 26.03.2017
