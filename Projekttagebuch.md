@@ -366,3 +366,9 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Nächste Schritte: 
 * Das Einreichen von Fragen vollends ermöglichen (bereits möglich aber noch ein kleiner Anzeigefehler vorhanden & es muss noch was am Adminpanel abgeändert werden (so z.B. der Counter für die Hinzugefügten Fragen))
 * Voraussichtlich fertig am Sonntag den 26.03.2017
+
+***
+### 25.03.2017 Dauer: 1 Stunden, erledigt von: Lukas
+* Nachtrag:
+* Adminpanel ist soweit fertig, das einzigste was noch nicht so funktioniert wie es soll, das ist editieren von eingreichten Fragen (hierbei handelt es sich um einen kleinen Datenbankfehler innerhalb des PHP-Files, jedoch ist die derzeitige Behebung aufgrund von Internetproblemen (zu langsam um was auf den Server zu laden) nicht möglich)
+* Vermutliche Fertigstellung des Adminpanels: heute Abend (25.03.2017)
