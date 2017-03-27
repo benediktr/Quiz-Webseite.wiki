@@ -378,3 +378,7 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Zweiter Nachtrag:
 * Das Problem hatte sich als komplexer herausgestellt, als anfangs gedacht - jedoch nach vielen Hilfsvariablen, etlichen "echos" und nach viel Schokolade habe ich es endlich gelöst
 * Das Adminpanel ist nun voll funktionstüchtig 
+
+***
+### 26.03.2017 Dauer: 5 Minuten, erledigt von: Lukas
+* Kleine Fehlerkorrektur beim einreichen der Fragen, so wurde eine Fehlermeldung ausgegeben obwohl man nur die Seite betreten hat (mit einer kleinen Hilfsvariable behoben)
