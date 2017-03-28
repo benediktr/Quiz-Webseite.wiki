@@ -382,3 +382,10 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ***
 ### 27.03.2017 Dauer: 5 Minuten, erledigt von: Lukas
 * Kleine Fehlerkorrektur beim einreichen der Fragen, so wurde eine Fehlermeldung ausgegeben obwohl man nur die Seite betreten hat (mit einer kleinen Hilfsvariable behoben)
+
+***
+### 28.08.2017 Dauer: 1 Stunde und 15 Minuten erledigt von Benedikt
+* Fertigstellung der Funktionsweise des game.php Skripts, die Antwortmöglichkeiten werden Random angezeigt
+* Es fehlt aber noch das CSS Styling zu dem aktuellen Design
+* Erweiterung des game_result.php Skripts, die richtige Antwort wird grün angezeigt die falschen rot
+* Nächster Schritt: CSS-Styling beider Skripte, Eintragung der Spiel-Ergebnisse in die Datenbank
