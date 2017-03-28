@@ -380,5 +380,5 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Das Adminpanel ist nun voll funktionstüchtig 
 
 ***
-### 26.03.2017 Dauer: 5 Minuten, erledigt von: Lukas
+### 27.03.2017 Dauer: 5 Minuten, erledigt von: Lukas
 * Kleine Fehlerkorrektur beim einreichen der Fragen, so wurde eine Fehlermeldung ausgegeben obwohl man nur die Seite betreten hat (mit einer kleinen Hilfsvariable behoben)
