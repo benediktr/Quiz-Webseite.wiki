@@ -391,8 +391,9 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Nächster Schritt: CSS-Styling beider Skripte, Eintragung der Spiel-Ergebnisse in die Datenbank
 
 ***
-### 29.03.2017 Dauer: 1 Stunde und 20 Minuten
+### 29.03.2017 Dauer: 1 Stunde und 30 Minuten
 * Fertigstellung des Spielprinzips
 * Die Ergebnisse werden jetzt in die Datenbank geschrieben
-* Fehlerbehebung
-* Nächster Schritt: CSS-Styling der Spiel-Seiten, 
+* Behebung von Fehlern
+* Erstellung von der Übersichtseite, welche alle 10 Durchläufe angezeigt wird
+* Nächster Schritt: CSS-Styling der Spiel-Seiten
