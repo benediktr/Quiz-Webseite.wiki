@@ -397,3 +397,9 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Behebung von Fehlern
 * Erstellung von der Übersichtseite, welche alle 10 Durchläufe angezeigt wird
 * Nächster Schritt: CSS-Styling der Spiel-Seiten
+
+***
+### 05.04.2017 Dauer: 1 Stunde und 15 Minuten erledigt von: Benedikt
+* Anpassung der Spielseiten an CSS
+* Behebung kleiner Fehler
+* Nächster Schritt: Wenn keine Fragen mehr verfügbar sind, sollte dies angezeigt werden
