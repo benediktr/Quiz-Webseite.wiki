@@ -403,3 +403,10 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Anpassung der Spielseiten an CSS
 * Behebung kleiner Fehler
 * Nächster Schritt: Wenn keine Fragen mehr verfügbar sind, sollte dies angezeigt werden
+
+***
+### 06.04.2017 Dauer: 1 Stunde und 25 Minuten erledigt von Benedikt
+* Implementierung einer Meldung wenn keine Fragen mehr verfügbar sind
+* Behebung des Fehlers, das die Scores aller Nutzer erhöht werden wenn einer spielt
+* Behebung keiner Fehler
+* Nächster Schritt: Testen des Quiz und das hinzufügen von Fragen
