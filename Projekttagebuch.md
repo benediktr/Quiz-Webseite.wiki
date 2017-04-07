@@ -410,3 +410,10 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Behebung des Fehlers, das die Scores aller Nutzer erhöht werden wenn einer spielt
 * Behebung keiner Fehler
 * Nächster Schritt: Testen des Quiz und das hinzufügen von Fragen
+
+***
+### 07.04.2017 Dauer: 5 Minuten, erledigt von: Lukas
+* Sicherheitsvorkehrungen bei den Formularen hinzugefügt mittels der Funktion 'htmlentities'
+* Sobald eine Frage beantwortet wurde, folgt die Lösung, hierbei wurde geändert das die Radio-Buttons deaktiviert wurden (mit disabled)
+* Behebung kleinerer Rechtschreibfehler
+* Nächste Schritte: weiter Testen und Fragen hinzufügen
