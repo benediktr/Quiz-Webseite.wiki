@@ -422,6 +422,7 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ### 10.04.2017 Dauer: 1 Stunde und 30 Minuten erledigt von Benedikt
 * Überlegen von Fragen zu den Bereich Natur, Kunst, Bibel
 * Vergrößerung der Eingabefelder des addquestions-Skripts: Frage auf 150 Zeichen und Antworten auf 60 Zeichen
+* Der Fehler wird jetzt angezeigt wenn nicht genung Fragen für eine neue Runde (10 Fragen) verfügbar sind
 
 ***
 ### 10.04.2017 Dauer: 30 Minuten, erledigt von: Lukas
