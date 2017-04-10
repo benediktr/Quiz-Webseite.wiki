@@ -417,3 +417,8 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Sobald eine Frage beantwortet wurde, folgt die Lösung, hierbei wurde geändert das die Radio-Buttons deaktiviert wurden (mit disabled)
 * Behebung kleinerer Rechtschreibfehler
 * Nächste Schritte: weiter Testen und Fragen hinzufügen
+
+***
+### 10.04.2017 Dauer: 1 Stunde und 30 Minuten erledigt von Benedikt
+* Überlegen von Fragen zu den Bereich Natur, Kunst, Bibel
+* Vergrößerung der Eingabefelder des addquestions-Skripts: Frage auf 150 Zeichen und Antworten auf 60 Zeichen
