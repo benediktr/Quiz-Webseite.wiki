@@ -419,7 +419,7 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Nächste Schritte: weiter Testen und Fragen hinzufügen
 
 ***
-### 10.04.2017 Dauer: 1 Stunde und 30 Minuten erledigt von Benedikt
+### 10.04.2017 Dauer: 2 Stunden erledigt von Benedikt
 * Überlegen von Fragen zu den Bereich Natur, Kunst, Bibel
 * Vergrößerung der Eingabefelder des addquestions-Skripts: Frage auf 150 Zeichen und Antworten auf 60 Zeichen
 * Der Fehler wird jetzt angezeigt wenn nicht genung Fragen für eine neue Runde (10 Fragen) verfügbar sind
@@ -429,3 +429,7 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 * Grafische Aufbesserung der Spielübersicht (game_overview.php), der Rangliste (rank.php) und der Startseite (index.php - hier wird nun ausgegeben, wenn man nicht eingeloggt ist, wie viele User sich bereits registriert haben)
 ![Overview](http://image.prntscr.com/image/1c8d8a6e3f334ef78007e0d793477743.png)
 ![Rank](http://image.prntscr.com/image/7da16e0a3cca47549c930c2539ab53e6.png)
+
+***
+### 11.04.2017 Dauer: 30 Minuten, erledigt von: Benedikt
+* Hinzufügen von Fragen zu den Bereich Geschichte
