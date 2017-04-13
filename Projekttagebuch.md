@@ -437,3 +437,7 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ***
 ### 12.04.2017 Dauer: 30 Minuten, erledigt von: Benedikt
 * Hinzufügen von Fragen zu den Bereich Wissenschaft
+
+***
+### 13.04.2017 Dauer: 30 Minuten, erledigt von: Benedikt
+* Hinzufügen von Fragen zu den Bereich Technologien
