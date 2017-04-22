@@ -450,3 +450,6 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ***
 ### 21.04.2017 Dauer: 15 Minuten, erledigt von: Lukas
 * Fehler im Adminpanel, bei welchem man keine Frage editieren und hinzufügen konnte, behoben
+***
+### 22.04.2017 Dauer: 10 Minuten, erledigt von: Benedikt
+* kleine Fehlerbehebung
