@@ -453,3 +453,5 @@ In einem Array sollen vier zufällig erzeugte Zahlen gespeichert werden, bevor e
 ***
 ### 22.04.2017 Dauer: 10 Minuten, erledigt von: Benedikt
 * kleine Fehlerbehebung
+***
+Das Projekt wurde fertiggestellt
